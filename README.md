@@ -4,6 +4,7 @@ Check out our [paper](https://arxiv.org/abs/2609.24972) and [project page](https
 
 ## 🔥 Updates
 
+- [12/17/2026] 🎉 Our paper was accepted by ICLR 2027! See u in SF!
 - [09/21/2026] Our [paper](https://arxiv.org/abs/2609.24972) is out! Check it out! [[project page]](https://regularized-rsi.com/)
 
 ## 🧬 Overview
